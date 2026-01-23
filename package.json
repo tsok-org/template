@@ -36,7 +36,7 @@
         "tslib": "^2.3.0",
         "tsx": "^4.20.6",
         "typescript": "5.9.3",
-        "typescript-eslint": "^8.46.2"
+        "typescript-eslint": "^8.53.0"
     },
     "dependencies": {}
 }
